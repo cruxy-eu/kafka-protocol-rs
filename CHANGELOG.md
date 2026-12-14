@@ -9,6 +9,8 @@
 ### Features
 
 * Use `crc-fast` 1.10.0 for hardware-accelerated record batch CRC32C checksums
+* Generate the messages from Kafka 4.4.0: `ApiVersions` v5, `ListOffsets` v11, `OffsetCommit` v10, `OffsetFetch` v10, `DeleteGroups` v3, and the streams group and `UnregisterController` messages
+* Add the error codes of Kafka 4.4.0 (134 to 136), and bring the messages of ten errors and the retriability of `ConcurrentTransactions` in line with Kafka's `Errors.java`
 
 ### Dependency updates
 
